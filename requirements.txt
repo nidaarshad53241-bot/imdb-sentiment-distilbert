@@ -1,0 +1,9 @@
+transformers>=4.40
+torch
+datasets
+scikit-learn
+accelerate
+gradio
+matplotlib
+seaborn
+pandas

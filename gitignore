@@ -1,0 +1,5 @@
+sentiment_model/
+sentiment_model.zip
+training_output/
+__pycache__/
+.ipynb_checkpoints/
